@@ -1,7 +1,0 @@
-Model,Split,Threshold,Matching_predictions,Mismatching_predictions,Agreement_percent
-LR,validation,0.5,3180,0,100.0
-LR,test,0.5,3181,0,100.0
-RF,validation,0.998,3180,0,100.0
-RF,test,0.998,3181,0,100.0
-XGB,validation,0.958,3180,0,100.0
-XGB,test,0.958,3181,0,100.0
