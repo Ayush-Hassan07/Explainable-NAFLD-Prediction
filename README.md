@@ -520,7 +520,7 @@ Author information, publication details, and DOI can be added following the form
 
 ## Acknowledgements
 
-Dr. Nazmul Hasan Sohel, Anesthesiology & Pain Physician, and Dr. Mahmuda Akter, Gynecologist & Surgeon, Mehrab Health Care & General Hospital, Astagram, Kishoregan
+Dr. Nazmul Hasan Sohel, Anesthesiology & Pain Physician, and Dr. Mahmuda Akter, Gynecologist & Surgeon, Mehrab Health Care & General Hospital, Astagram, Kishoreganj
 
 ---
 
