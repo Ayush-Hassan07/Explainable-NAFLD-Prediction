@@ -1,0 +1,97 @@
+,0
+ALT,0.45987603
+"Hyperlipidemia (No=0, Yes=1)",0.15403305
+LDL,0.06757725
+Trombosit,0.04627402
+Hip Circumference,0.035317466
+Triglycerides,0.0346974
+ALP,0.034508325
+Glucose,0.03260441
+WBC,0.021979539
+Mean Platelet Volume,0.017352954
+LDH,0.010783736
+Fibroscan S,0.010732235
+Uric Acid,0.008886672
+MCV,0.0075022974
+HDL,0.006880061
+Weight,0.0064529865
+BMI,0.0054583135
+Height,0.0052821436
+Total_Protiens,0.0042944034
+Total_Bilirubin,0.0033636505
+Albumin,0.0033365225
+Age,0.0028172422
+Direct_Bilirubin,0.0026471412
+AST,0.0025324288
+Albumin_and_Globulin_Ratio,0.0022845124
+FBS,0.0022146981
+Waist,0.0022119626
+Urea,0.002194322
+Platelets,0.0017171243
+Gender,0.0016079678
+Cholesterol,0.0010833716
+Diabetes Status (Yes/No),0.0005256828
+MCH,0.00045558755
+LDL/HDL,0.00023896729
+TSH,0.00015426471
+Hemoglobin,9.5379735e-05
+Iron,2.5889749e-05
+Ferritin,0.0
+T4,0.0
+"Cirrhosis (No=0, Yes=1) (If Fibrosis is 4, there is Cirrhosis)",0.0
+Patient PT,0.0
+"Fibrosis status (No=0, Yes=1) (Fibrosis 1 and above, there is Fibrosis)",0.0
+Systolic Blood Pressure,0.0
+"Metabolic syndrome (No=0, Yes=1)",0.0
+Hematocrit,0.0
+C Peptide,0.0
+"Diagnosis according to SAF (NASH=1, NAFL=2)",0.0
+Microalbumin Spot Urine,0.0
+"Advanced Fibrosis (No=0, Yes=1) (If Fibrosis is 3 and above, there is Advanced Fibrosis)",0.0
+"Significant Fibrosis (No=0, Yes=1) (If Fibrosis 2 and above, there is Significant Fibrosis)",0.0
+"NAS score>=4 and Fibrosis>=2 (If NAS score>=4 and Fibrosis>=2 = 1, If not = 0)",0.0
+BUN,0.0
+Fibrosis,0.0
+OH,0.0
+Creatinine,0.0
+MCHC,0.0
+ESR,0.0
+Lymphocyte,0.0
+Steatosis,0.0
+"Smoking Status (Never Smoked=1, Left Smoking=2, Smoking=3)",0.0
+Monocyte%,0.0
+"Hypertension (No=0, Yes=1)",0.0
+Hemoglobin - A1C,0.0
+Basophil%,0.0
+TIBC,0.0
+HOMA,0.0
+Control PT,0.0
+Neutrophil,0.0
+CRP,0.0
+"Insulin resistance according to HOMA (insulin resistance = 1, no insulin resistance = 2)",0.0
+Activity%,0.0
+Neutrophil%,0.0
+INR,0.0
+Ceruloplasmin,0.0
+Eosinophil%,0.0
+HbA1c,0.0
+T3,0.0
+CK,0.0
+futime,0.0
+CAP score,0.0
+Lymphocyte%,0.0
+PT,0.0
+Diastolic Blood Pressure,0.0
+GGT,0.0
+Fibroscan F,0.0
+Vitamin A,0.0
+Monocyte,0.0
+Microalbumin/Creatinine Ratio,0.0
+Insulin,0.0
+RBC,0.0
+Eosinophil,0.0
+basophil,0.0
+Activity,0.0
+E score,0.0
+Vitamin D,0.0
+NAS score according to Kleiner,0.0
