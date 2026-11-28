@@ -1,0 +1,206 @@
+Prepared from Thesis.zip. Only code notebooks (with cleared outputs), aggregate metrics and plots retained.
+
+notebooks/01_data_preparation/Dataset_Preparation.ipynb
+notebooks/02_base_models/LR_RF_XGBoost_Training.ipynb
+notebooks/03_stacking/Stacking_Ensemble.ipynb
+notebooks/04_weighted_ensemble/Adaptive_Ensemble.ipynb
+notebooks/05_explainability/Adaptive_Ensemble_SHAP.ipynb
+notebooks/05_explainability/XGBoost_Stacking_SHAP.ipynb
+notebooks/06_published_benchmarks/Alizargar_Paper_4.ipynb
+notebooks/06_published_benchmarks/Bao_Paper_23.ipynb
+notebooks/06_published_benchmarks/Xiao_Paper_14.ipynb
+notebooks/06_published_benchmarks/Yang_Paper_8.ipynb
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/complete_validation_test_comparison.csv
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/experimental_summary.json
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_MCC_ranking.csv
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_ROC_AUC_ranking.csv
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_ROC_curve_comparison.png
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_ROC_curve_comparison.svg
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_balanced_Brier_comparison.png
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_balanced_Brier_comparison.svg
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_balanced_Brier_ranking.csv
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_confusion_matrices.png
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_confusion_matrices.svg
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_sensitivity_specificity.csv
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_sensitivity_specificity_comparison.png
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/test_sensitivity_specificity_comparison.svg
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/validation_vs_test_MCC.png
+results/Capstone_redo/AdaptiveEnsemble/Research_Results/validation_vs_test_MCC.svg
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_beeswarm.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_dependence_1_LDL_HDL.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_dependence_2_Fibroscan_F.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_dependence_3_Fibroscan_S.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_dependence_4_CAP_score.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_dependence_5_E_score.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_dependence_6_Albumin_and_Globulin_Ratio.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_clinical_only_importance.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_dependence_1_LDL_HDL.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_dependence_2_Fibroscan_F.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_dependence_3_Fibroscan_S.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_dependence_4_CAP_score.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_dependence_5_index.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_dependence_6_E_score.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_feature_importance.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_waterfall_true_negative_representative.png
+results/Capstone_redo/AdaptiveEnsemble/SHAP_Analysis/plots/adaptive_ensemble_shap_waterfall_true_positive_representative.png
+results/Capstone_redo/AdaptiveEnsemble/metrics/candidate_ensemble_weights.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/candidate_performance_diversity_scores.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/class_specific_probability_quality.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/diversity_summary.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/final_test_evaluation.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/final_validation_test_consolidated_comparison.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/hard_disagreement_matrix.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/individual_mcc_optimized_validation.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/individual_validation_metrics.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/individual_vs_ensemble_validation_comparison.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/performance_comparison.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/performance_skill_scores.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/probability_correlation_matrix.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/probability_distance_matrix.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/test_bootstrap_confidence_intervals.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/test_paired_bootstrap_differences.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/threshold_consistency_check.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/validation_bootstrap_confidence_intervals.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/validation_ensemble_comparison.csv
+results/Capstone_redo/AdaptiveEnsemble/metrics/validation_paired_bootstrap_differences.csv
+results/Capstone_redo/AdaptiveEnsemble/plots/Adaptive_test_ROC_curve_comparison.png
+results/Capstone_redo/AdaptiveEnsemble/plots/LR_probability_by_class.png
+results/Capstone_redo/AdaptiveEnsemble/plots/RF_probability_by_class.png
+results/Capstone_redo/AdaptiveEnsemble/plots/XGB_probability_by_class.png
+results/Capstone_redo/AdaptiveEnsemble/plots/test_ROC_curve_comparison.svg
+results/Capstone_redo/AdaptiveEnsemble/plots/test_balanced_Brier_comparison.png
+results/Capstone_redo/AdaptiveEnsemble/plots/test_balanced_Brier_comparison.svg
+results/Capstone_redo/AdaptiveEnsemble/plots/test_confusion_matrices.png
+results/Capstone_redo/AdaptiveEnsemble/plots/test_confusion_matrices.svg
+results/Capstone_redo/AdaptiveEnsemble/plots/test_sensitivity_specificity_comparison.png
+results/Capstone_redo/AdaptiveEnsemble/plots/test_sensitivity_specificity_comparison.svg
+results/Capstone_redo/AdaptiveEnsemble/plots/validation_vs_test_MCC.png
+results/Capstone_redo/AdaptiveEnsemble/plots/validation_vs_test_MCC.svg
+results/Capstone_redo/LR/metrics/all_split_metrics.csv
+results/Capstone_redo/LR/metrics/test_metrics.csv
+results/Capstone_redo/LR/metrics/validation_metrics.csv
+results/Capstone_redo/LR/plots/LR_test_confusion_matrix.png
+results/Capstone_redo/LR/plots/LR_test_pr_curve.png
+results/Capstone_redo/LR/plots/LR_test_roc_auc.png
+results/Capstone_redo/LR/plots/train_confusion_matrix.png
+results/Capstone_redo/LR/plots/train_pr_curve.png
+results/Capstone_redo/LR/plots/train_roc_auc.png
+results/Capstone_redo/LR/plots/validation_confusion_matrix.png
+results/Capstone_redo/LR/plots/validation_pr_curve.png
+results/Capstone_redo/LR/plots/validation_roc_auc.png
+results/Capstone_redo/RF/metrics/all_split_metrics.csv
+results/Capstone_redo/RF/metrics/test_metrics.csv
+results/Capstone_redo/RF/metrics/validation_metrics.csv
+results/Capstone_redo/RF/plots/RF_test_confusion_matrix.png
+results/Capstone_redo/RF/plots/RF_test_pr_curve.png
+results/Capstone_redo/RF/plots/RF_test_roc_auc.png
+results/Capstone_redo/RF/plots/train_confusion_matrix.png
+results/Capstone_redo/RF/plots/train_pr_curve.png
+results/Capstone_redo/RF/plots/train_roc_auc.png
+results/Capstone_redo/RF/plots/validation_confusion_matrix.png
+results/Capstone_redo/RF/plots/validation_pr_curve.png
+results/Capstone_redo/RF/plots/validation_roc_auc.png
+results/Capstone_redo/SHAP/plots/Stacking/stacking_meta_shap_beeswarm_FINAL.png
+results/Capstone_redo/SHAP/plots/XGBoost/xgboost_shap_bar_top15_substantive.png
+results/Capstone_redo/SHAP/plots/XGBoost/xgboost_shap_beeswarm_top15_FINAL.png
+results/Capstone_redo/SHAP/plots/XGBoost/xgboost_shap_beeswarm_top15_substantive.png
+results/Capstone_redo/SHAP/plots/XGBoost/xgboost_shap_dependence_monocyte_FINAL.png
+results/Capstone_redo/SHAP/plots/XGBoost/xgboost_shap_waterfall_representative_class0_FINAL.png
+results/Capstone_redo/StackingEnsemble/metrics/all_split_metrics.csv
+results/Capstone_redo/StackingEnsemble/metrics/meta_selection_metrics.csv
+results/Capstone_redo/StackingEnsemble/metrics/test_metrics.csv
+results/Capstone_redo/StackingEnsemble/metrics/validation_metrics.csv
+results/Capstone_redo/StackingEnsemble/plots/Stacking_test_confusion_matrix.png
+results/Capstone_redo/StackingEnsemble/plots/Stacking_test_pr_curve.png
+results/Capstone_redo/StackingEnsemble/plots/Stacking_test_roc_auc.png
+results/Capstone_redo/StackingEnsemble/plots/meta_selection_confusion_matrix.png
+results/Capstone_redo/StackingEnsemble/plots/meta_selection_pr_curve.png
+results/Capstone_redo/StackingEnsemble/plots/meta_selection_roc_auc.png
+results/Capstone_redo/StackingEnsemble/plots/train_confusion_matrix.png
+results/Capstone_redo/StackingEnsemble/plots/train_pr_curve.png
+results/Capstone_redo/StackingEnsemble/plots/train_roc_auc.png
+results/Capstone_redo/StackingEnsemble/plots/validation_confusion_matrix.png
+results/Capstone_redo/StackingEnsemble/plots/validation_pr_curve.png
+results/Capstone_redo/StackingEnsemble/plots/validation_roc_auc.png
+results/Capstone_redo/XGB/metrics/all_split_metrics.csv
+results/Capstone_redo/XGB/metrics/test_metrics.csv
+results/Capstone_redo/XGB/metrics/validation_metrics.csv
+results/Capstone_redo/XGB/plots/XGB_test_confusion_matrix.png
+results/Capstone_redo/XGB/plots/XGB_test_roc_auc.png
+results/Capstone_redo/XGB/plots/test_pr_curve.png
+results/Capstone_redo/XGB/plots/train_confusion_matrix.png
+results/Capstone_redo/XGB/plots/train_pr_curve.png
+results/Capstone_redo/XGB/plots/train_roc_auc.png
+results/Capstone_redo/XGB/plots/validation_confusion_matrix.png
+results/Capstone_redo/XGB/plots/validation_pr_curve.png
+results/Capstone_redo/XGB/plots/validation_roc_auc.png
+results/Paper 14/metrics/aggregate_metrics.csv
+results/Paper 14/metrics/base_model_metrics.csv
+results/Paper 14/metrics/base_models_aggregate_metrics.csv
+results/Paper 14/metrics/base_models_per_class_metrics.csv
+results/Paper 14/metrics/oof_auc_per_model.csv
+results/Paper 14/metrics/per_class_metrics.csv
+results/Paper 14/metrics/probabilities.csv
+results/Paper 14/metrics/selected_features.csv
+results/Paper 14/plots/auc_comparison_bar.png
+results/Paper 14/plots/calibration_curve.png
+results/Paper 14/plots/confusion_matrix.png
+results/Paper 14/plots/decision_curve_analysis.png
+results/Paper 14/plots/feature_importance_native.png
+results/Paper 14/plots/precision_recall_curve.png
+results/Paper 14/plots/roc_curve_comparison.png
+results/Paper 14/plots/shap_bar_plot.png
+results/Paper 14/plots/shap_summary_plot.png
+results/Paper 23/metrics/aggregate_metrics.csv
+results/Paper 23/metrics/feature_importance_RF.csv
+results/Paper 23/metrics/per_class_metrics.csv
+results/Paper 23/metrics/shap_values_RF.csv
+results/Paper 23/plots/calibration_curve_RF.png
+results/Paper 23/plots/confusion_matrix_LDA.png
+results/Paper 23/plots/confusion_matrix_LR.png
+results/Paper 23/plots/confusion_matrix_NB.png
+results/Paper 23/plots/confusion_matrix_RF.png
+results/Paper 23/plots/confusion_matrix_SVM.png
+results/Paper 23/plots/confusion_matrix_XGBoost.png
+results/Paper 23/plots/feature_importance_RF.png
+results/Paper 23/plots/pr_comparison.png
+results/Paper 23/plots/roc_comparison.png
+results/Paper 23/plots/shap_bar_RF.png
+results/Paper 23/plots/shap_summary_RF.png
+results/Paper 4/metrics/aggregate_metrics.csv
+results/Paper 4/metrics/feature_importance_Random_Forest.csv
+results/Paper 4/metrics/feature_importance_XGBoost.csv
+results/Paper 4/metrics/per_class_metrics.csv
+results/Paper 4/metrics/validation_aggregate_metrics.csv
+results/Paper 4/metrics/validation_per_class_metrics.csv
+results/Paper 4/plots/calibration_curves.png
+results/Paper 4/plots/confusion_matrix_Decision_Tree.png
+results/Paper 4/plots/confusion_matrix_KNN.png
+results/Paper 4/plots/confusion_matrix_Logistic_Regression.png
+results/Paper 4/plots/confusion_matrix_Random_Forest.png
+results/Paper 4/plots/confusion_matrix_SVM.png
+results/Paper 4/plots/confusion_matrix_Voting_Ensemble_PAPER_BENCHMARK.png
+results/Paper 4/plots/confusion_matrix_XGBoost.png
+results/Paper 4/plots/feature_importance_Random_Forest.png
+results/Paper 4/plots/feature_importance_XGBoost.png
+results/Paper 4/plots/precision_recall_comparison.png
+results/Paper 4/plots/roc_comparison.png
+results/Paper 4/plots/shap_bar_Random_Forest.png
+results/Paper 4/plots/shap_bar_XGBoost.png
+results/Paper 4/plots/shap_summary_Random_Forest.png
+results/Paper 4/plots/shap_summary_XGBoost.png
+results/Paper 8/all_model_results_aggregate.csv
+results/Paper 8/all_model_results_per_class.csv
+results/Paper 8/calibration_curve.png
+results/Paper 8/confusion_matrices_all.png
+results/Paper 8/dca_curve.png
+results/Paper 8/feature_importance.png
+results/Paper 8/per_class_f1_bar.png
+results/Paper 8/per_class_heatmap.png
+results/Paper 8/roc_curve.png
+results/Paper 8/shap_bar.png
+results/Paper 8/shap_dependence_ALT.png
+results/Paper 8/shap_dependence_Height.png
+results/Paper 8/shap_summary.png
+results/Paper 8/shap_waterfall_tn.png
+results/Paper 8/shap_waterfall_tp.png
