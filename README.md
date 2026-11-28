@@ -15,11 +15,11 @@
 
 ## TL;DR
 
-This repository presents an explainable machine learning framework for **Non-Alcoholic Fatty Liver Disease (NAFLD) prediction**, integrating heterogeneous clinical datasets, individual classifiers, stacking ensembles, weighted soft voting, and SHAP-based explainability.
+This repository presents an explainable machine learning methodology for **Non-Alcoholic Fatty Liver Disease (NAFLD) prediction**, integrating heterogeneous clinical datasets, individual classifiers, stacking ensembles, weighted soft voting, and SHAP-based explainability.
 
 Four publicly available liver-disease datasets containing **18,850 observations** were integrated with **2,353 hospital-derived clinical records from Bangladesh**, resulting in a unified dataset of **21,203 observations** represented by 97 modelling predictor columns.
 
-Three base classifiers—**Logistic Regression (LR), Random Forest (RF), and XGBoost**—were developed and combined through validation-based stacking and several weighted ensemble configurations.
+Three base classifiers, **Logistic Regression (LR), Random Forest (RF), and XGBoost**, were developed and combined through validation-based stacking and several weighted ensemble configurations.
 
 On the independent test set, XGBoost achieved an **MCC of 0.6310**, while the stacking ensemble achieved a **ROC-AUC of 0.9786**. Among the four representative weighted-voting configurations, equal-weight voting achieved the highest MCC (0.6042), while the proposed adaptive ensemble was evaluated to investigate the combined influence of model performance and prediction diversity.
 
@@ -45,7 +45,7 @@ SHAP analysis was incorporated to examine the contributions of input features an
 
 ## Method at a Glance
 
-The research framework consists of dataset integration, preprocessing, individual model development, ensemble evaluation, and explainability.
+The research methodology consists of dataset integration, preprocessing, individual model development, ensemble evaluation, and explainability.
 
 ```mermaid
 flowchart TD
@@ -105,8 +105,8 @@ The final dataset is severely imbalanced:
 
 | Class | Observations | Percentage |
 |---|---:|---:|
-| Class 0 — NAFLD Negative | 381 | 1.80% |
-| Class 1 — NAFLD Positive | 20,822 | 98.20% |
+| Class 0: NAFLD Negative | 381 | 1.80% |
+| Class 1: NAFLD Positive | 20,822 | 98.20% |
 | **Total** | **21,203** | **100%** |
 
 ### Train, Validation, and Test Split
@@ -308,7 +308,7 @@ The experiments compared Logistic Regression, Random Forest, and XGBoost under t
 
 These comparisons were conducted to investigate the influence of preprocessing and model-development decisions under a consistent experimental setting, rather than to reproduce the original studies' numerical results.
 
-The benchmark experiments demonstrated that the proposed preprocessing framework did not consistently outperform all published alternatives.
+The benchmark experiments demonstrated that the proposed preprocessing methodology did not consistently outperform all published alternatives.
 
 ---
 
@@ -476,7 +476,7 @@ Raw hospital data and restricted patient-level artifacts are excluded from the r
 
 ## 13. Scope and Limitations
 
-The experimental framework has several limitations:
+The experimental methodology has several limitations:
 
 - The combined dataset contains substantial structured missingness.
 - The class distribution is severely imbalanced.
