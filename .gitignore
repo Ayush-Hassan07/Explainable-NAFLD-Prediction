@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.key
+credentials.json
+service-account.json
+
+# Private and restricted clinical data
+private_data/
+raw_data/
+patient_data/
+restricted_data/
+data/private/
+data/raw/
+
+# Large derived datasets
+*_imputed.csv
+smote_balanced_training.csv
+*predictions.csv
+*meta_features.csv
+split_assignments.csv
+
+# Saved trained models
+*.pkl
+*.pickle
+*.joblib
+*.pth
+*.pt
+*.h5
+*.hdf5
+
+# Temporary outputs
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
