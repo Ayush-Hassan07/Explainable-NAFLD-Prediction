@@ -38,7 +38,7 @@ SHAP analysis was incorporated to examine the contributions of input features an
 - **Stacking Ensemble:** Logistic Regression-based meta-learning through validation-based holdout blending.
 - **Weighted Soft Voting:** Evaluation of equal-weight, performance-aware, probability-diversity-aware, and adaptive weighting configurations.
 - **Published Benchmark Comparison:** Adapted reproduction of methodologies from Alizargar et al., Yang et al., Xiao et al., and Bao et al.
-- **Explainable Artificial Intelligence:** SHAP-based interpretation of XGBoost, stacking meta-features, and adaptive ensemble predictions.
+- **Explainable Artificial Intelligence:** SHAP-based interpretation of XGBoost, and adaptive ensemble predictions.
 - **Independent Test Evaluation:** Classification, discrimination, and probability-quality metrics.
 
 ---
@@ -125,8 +125,6 @@ The training, validation, and test partitions were maintained separately during 
 ### Data Availability
 
 The custom clinical dataset originated from collaborating hospitals in Bangladesh and is not distributed publicly. Public datasets must be obtained independently according to their respective terms.
-
-See `docs/DATA_ACCESS.md` for additional information.
 
 ---
 
@@ -331,13 +329,7 @@ The analysis included:
 
 Prominent features included triglycerides, ALT, and other clinical and biochemical measurements.
 
-### 8.2 Stacking Ensemble Explainability
-
-SHAP was applied to the Logistic Regression meta-learner to investigate the contributions of the three base-classifier probability inputs.
-
-These explanations describe the relative influence of the constituent models rather than the direct contributions of original clinical variables.
-
-### 8.3 Adaptive Ensemble Explainability
+### 8.2 Adaptive Ensemble Explainability
 
 Model-agnostic permutation SHAP was used to explain the locked adaptive ensemble.
 
@@ -362,8 +354,6 @@ The most influential features in the clinical-feature-only ranking included:
 | 4 | CAP Score | 0.0897 |
 | 5 | E Score | 0.0781 |
 
-The original fitted model included the non-clinical `index` predictor. The clinical-feature-only ranking excludes that identifier for presentation, but the underlying model and SHAP calculations remain unchanged.
-
 SHAP values describe model predictions and should not be interpreted as causal clinical effects.
 
 ---
@@ -372,30 +362,32 @@ SHAP values describe model predictions and should not be interpreted as causal c
 
 ```text
 Explainable-NAFLD-Prediction/
-|
-|-- README.md
-|-- .gitignore
-|
-|-- notebooks/
-|   |-- 01_data_preparation/
-|   |-- 02_base_models/
-|   |-- 03_stacking/
-|   |-- 04_weighted_ensemble/
-|   |-- 05_explainability/
-|   |-- 06_published_benchmarks/
-|
-|-- results/
-|   |-- Capstone_redo/
-|   |-- Paper 4/
-|   |-- Paper 8/
-|   |-- Paper 14/
-|   |-- Paper 23/
-|
+│
+├── README.md
+├── notebooks/
+│   ├── 01_data_preparation/
+│   ├── 02_base_models/
+│   ├── 03_stacking/
+│   ├── 04_weighted_ensemble/
+│   ├── 05_explainability/
+│   └── 06_published_benchmarks/
+│
+├── results/
+│   ├── Proposed_Framework/
+│   │   ├── LR/
+│   │   ├── RF/
+│   │   ├── XGB/
+│   │   ├── StackingEnsemble/
+│   │   ├── AdaptiveEnsemble/
+│   │   └── SHAP/
+│   │
+│   ├── Paper_15/
+│   ├── Paper_16/
+│   ├── Paper_17/
+│   └── Paper_18/
+│
 |-- docs/
-|   |-- DATA_ACCESS.md
 |   |-- REPRODUCIBILITY.md
-|   |-- INCLUDED_FILES.txt
-|   |-- LICENSE_GUIDANCE.md
 ```
 
 The `notebooks` directory contains the implementation notebooks for dataset preparation, base-model training, stacking, weighted ensemble analysis, SHAP explainability, and the adapted published benchmark methods.
@@ -482,7 +474,6 @@ The experimental methodology has several limitations:
 - The class distribution is severely imbalanced.
 - The fused models have not undergone independent external validation.
 - The stacking meta-learner was trained through validation-based holdout blending.
-- Some models include a row-order identifier among their predictors.
 - The models depend on the original data sources and preprocessing strategy.
 - The custom clinical dataset cannot be assumed to represent broader clinical populations.
 
@@ -521,7 +512,7 @@ The findings demonstrate that no single modelling configuration consistently dom
 
 ## Citation
 
-If you use the research implementation, experimental methodology, or archived results, please cite the associated thesis or journal paper when its final bibliographic information becomes available.
+If you use the research implementation, experimental methodology, or archived results, please cite the associated journal paper when its final bibliographic information becomes available.
 
 Author information, publication details, and DOI can be added following the formal publication of the research.
 
@@ -529,9 +520,7 @@ Author information, publication details, and DOI can be added following the form
 
 ## Acknowledgements
 
-This research uses publicly available liver-disease datasets and hospital-derived clinical information collected in Bangladesh with physician assistance.
-
-Acknowledgements of collaborating hospitals, academic supervisors, institutions, and data providers should follow their respective approval and attribution requirements.
+Dr. Nazmul Hasan Sohel, Anesthesiology & Pain Physician, and Dr. Mahmuda Akter, Gynecologist & Surgeon, Mehrab Health Care & General Hospital, Astagram, Kishoregan
 
 ---
 
