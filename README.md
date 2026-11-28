@@ -38,7 +38,7 @@ SHAP analysis was incorporated to examine the contributions of input features an
 - **Stacking Ensemble:** Logistic Regression-based meta-learning through validation-based holdout blending.
 - **Weighted Soft Voting:** Evaluation of equal-weight, performance-aware, probability-diversity-aware, and adaptive weighting configurations.
 - **Published Benchmark Comparison:** Adapted reproduction of methodologies from Alizargar et al., Yang et al., Xiao et al., and Bao et al.
-- **Explainable Artificial Intelligence:** SHAP-based interpretation of XGBoost, and adaptive ensemble predictions.
+- **Explainable Artificial Intelligence:** SHAP-based interpretation of XGBoost and adaptive ensemble predictions.
 - **Independent Test Evaluation:** Classification, discrimination, and probability-quality metrics.
 
 ---
