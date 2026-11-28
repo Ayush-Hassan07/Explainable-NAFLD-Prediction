@@ -124,7 +124,15 @@ The training, validation, and test partitions were maintained separately during 
 
 ### Data Availability
 
-The custom clinical dataset originated from collaborating hospitals in Bangladesh and is not distributed publicly. Public datasets must be obtained independently according to their respective terms.
+The custom clinical dataset, comprising 2,353 patient records collected from collaborating hospitals in Bangladesh, is hosted on Kaggle for research purposes.
+
+**Collected Clinical Dataset:** [Non-Alcoholic Fatty Liver Dataset (Kaggle)](https://www.kaggle.com/datasets/ayushhassanraiyan/non-alcoholic-fatty-liver-dataset)
+
+**Dataset File:** `Updated_Collected dataset.xlsx`
+
+The remaining four publicly available datasets were obtained from Kaggle and the UCI Machine Learning Repository. These datasets were integrated with the collected clinical records to construct the final dataset of 21,203 observations.
+
+Users should consult the respective dataset pages for access conditions, licensing information, and appropriate attribution.
 
 ---
 
